@@ -1,7 +1,7 @@
-const express = require("express");
+import express from 'express';
 const app = express();
-const userRoute = require("./routes/user");
-const staticRoute = require("./routes/staticRoute.js");
+import userRoute from './routes/user.js';
+import staticRoute from './routes/staticRoute.js'
 
 app.use("/user", userRoute);
 app.use("/", staticRoute);

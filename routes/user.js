@@ -1,9 +1,11 @@
-const express = require("express");
-const {handleUsignup} = require('../controllers/user');
+import { Router } from 'express';
 
-const router = express.Router();
+const router = Router();
+
+import {handleUsignup} from '../controllers/user.js';
 
 router.post('/', handleUsignup)
 
 
-module.exports = router;
+//module.exports = router;
+export default router;
