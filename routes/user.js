@@ -1,10 +1,9 @@
 import { Router } from 'express';
+import { handleUsignup } from "../controllers/user.js";
 
 const router = Router();
 
-import {handleUsignup} from '../controllers/user.js';
-
-router.post('/', handleUsignup)
+router.post('/', handleUsignup);
 
 
 //module.exports = router;

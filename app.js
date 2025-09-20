@@ -1,7 +1,9 @@
 import express from 'express';
 const app = express();
 import userRoute from './routes/user.js';
-import staticRoute from './routes/staticRoute.js'
+import staticRoute from './routes/staticRoute.js';
+
+app.use(express.urlencoded({ extended: true }));
 
 app.use("/user", userRoute);
 app.use("/", staticRoute);
